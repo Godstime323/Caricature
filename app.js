@@ -1,13 +1,6 @@
 const $=s=>document.querySelector(s);
 const palette=[["#f3a0c9","#211321","GIRL<br>POWER"],["#f4c13e","#163a62","NO<br>STATIC"],["#d4d0ca","#d9412f","AFTER<br>HOURS"],["#a6c5b7","#342d27","OFF<br>GRID"],["#ef6eaa","#222","LOUD<br>MIND"],["#b4c7e8","#171717","NIGHT<br>SHIFT"]];
-let products=[
-{id:1,name:"AIRBRUSH GRAPHIC TEE",price:32,colour:"Pink / Black",label:"NEW DROP"},
-{id:2,name:"NO STATIC TEE",price:30,colour:"Yellow / Blue",label:"BESTSELLER"},
-{id:3,name:"AFTER HOURS TEE",price:34,colour:"Stone / Red",label:"LIMITED"},
-{id:4,name:"OFF GRID HOODIE",price:58,colour:"Sage / Brown",label:""},
-{id:5,name:"LOUD MIND BEANIE",price:25,colour:"Pink / Black",label:"PRE-ORDER"},
-{id:6,name:"NIGHT SHIFT CAP",price:28,colour:"Blue / Black",label:""}
-];
+let products=[];
 let cart=JSON.parse(localStorage.getItem("streetCart")||"[]");
 let settings=JSON.parse(localStorage.getItem("streetBrand")||"{}");
 function applyBrand(){const name=settings.name||"YOUR BRAND",font=settings.font||"Archivo Black",accent=settings.accent||"#e4ff00",announcement=settings.announcement||"FREE UK SHIPPING ON ORDERS OVER £75";document.documentElement.style.setProperty("--display",`"${font}",sans-serif`);document.documentElement.style.setProperty("--accent",accent);$("#brandLogo").innerHTML=name.replace(/\s/g,"<span>")+"</span>".repeat(Math.max(0,name.trim().split(/\s+/).length-1));$("#footerBrand").textContent=name.replace(/\s/g,"");$("#heroTitle").innerHTML=(name.split(" ")[0]||"WEAR")+"<br><span>YOUR</span><br>WORLD.";$(".announcement").textContent=announcement;$("#nameInput").value=name;$("#fontInput").value=font;$("#accentInput").value=accent;$("#announcementInput").value=announcement;document.title=name+" — Streetwear"}
