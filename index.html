@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>YOUR BRAND — Streetwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">FREE UK SHIPPING ON ORDERS OVER £75</div>
+  <header class="site-header">
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <a class="brand" id="brandLogo" href="#">YOUR<span>BRAND</span></a>
+    <nav class="desktop-nav"><a href="#shop">SHOP ALL</a><a href="#about">ABOUT</a><a href="#footer">INFO</a></nav>
+    <button class="cart-trigger" id="cartBtn">CART (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="hero-copy">
+        <p class="eyebrow">INDEPENDENT STREETWEAR · EST. 2026</p>
+        <h1 id="heroTitle">WEAR<br><span>YOUR</span><br>WORLD.</h1>
+        <p class="hero-note">Graphic pieces. Everyday uniform. Made to stand out.</p>
+        <a class="shop-link" href="#shop">SHOP THE DROP <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstract streetwear artwork">
+        <div class="art-sticker sticker-one">NO<br>RULES</div>
+        <div class="art-orbit"></div>
+        <div class="art-face">✳</div>
+        <div class="art-sticker sticker-two">MAKE<br>NOISE</div>
+        <div class="art-caption">DROP 001 / 26</div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>FRESH FROM THE DROP<span>®</span></h2></div><p class="product-total" id="productTotal">06 ITEMS</p></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+    <section class="manifesto"><p class="eyebrow">NOT MADE TO BLEND IN</p><h2>GOOD CLOTHES.<br><em>LOUD ENERGY.</em></h2><p>Built for the ones who make their own lane.</p></section>
+  </main>
+
+  <footer id="footer"><a class="footer-logo" href="#" id="footerBrand">YOURBRAND</a><div class="footer-links"><a href="#footer">CONTACT</a><a href="#footer">SHIPPING</a><a href="#footer">RETURNS</a><a href="#footer">PRIVACY</a></div><small>© <span id="year"></span> YOURBRAND. ALL RIGHTS RESERVED.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><h3>YOUR BAG <span id="drawerCount">(0)</span></h3><button class="close-btn" data-close>×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is empty.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>SUBTOTAL</span><strong id="subtotal">£0.00</strong></div><p class="shipping-note">Shipping and taxes calculated at checkout.</p><button class="checkout-btn" id="checkoutBtn">CHECK OUT ↗</button><p class="secure-note">SECURE CHECKOUT · DEMO MODE UNTIL PAYMENTS ARE CONNECTED</p></div>
+  </aside>
+
+  <aside class="drawer customizer" id="customizer">
+    <div class="drawer-head"><h3>BRAND STUDIO</h3><button class="close-btn" data-close>×</button></div>
+    <p class="studio-intro">Make this storefront yours. Changes preview instantly on this device.</p>
+    <label>BRAND NAME<input id="nameInput" maxlength="24" value="YOUR BRAND"></label>
+    <label>DISPLAY FONT<select id="fontInput"><option value="Archivo Black">Archivo Black</option><option value="Anton">Anton</option><option value="Space Grotesk">Space Grotesk</option><option value="DM Sans">DM Sans</option></select></label>
+    <label>ACCENT COLOUR<input id="accentInput" type="color" value="#e4ff00"></label>
+    <label>ANNOUNCEMENT BAR<input id="announcementInput" maxlength="70" value="FREE UK SHIPPING ON ORDERS OVER £75"></label>
+    <div class="studio-actions"><button class="checkout-btn" id="saveBrand">SAVE BRAND SETTINGS</button><button class="text-btn" id="resetBrand">RESET DEMO</button></div>
+    <p class="studio-hint">Tip: use the menu button (☰) to reopen Brand Studio. For a live shop, replace demo products and connect Stripe using the setup guide.</p>
+  </aside>
+  <div class="menu-panel" id="menuPanel"><button class="close-btn" id="closeMenu">×</button><a href="#shop">SHOP ALL</a><a href="#about">ABOUT</a><button id="openStudio">CUSTOMISE BRAND ↗</button></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
